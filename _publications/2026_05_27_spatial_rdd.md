@@ -1,7 +1,7 @@
 ---
 title: "Segment Fixed Effects in Spatial Regression Discontinuity Designs"
 collection: publications
-category: wip
+category: working
 permalink: /2026_05_27_spatial_rdd
 excerpt: ''
 date: 2026-05-27
